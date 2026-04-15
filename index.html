@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Sophia Dagoc</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #fff0f3;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #ffdae0;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 2px solid #f8b1c0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 35px;
+            text-transform: uppercase;
+            color: #b36b7a;
+            letter-spacing: 2px;
+        }
+
+        .degree-subtitle {
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+            font-family: monospace;
+            color: #d88193;
+            background: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 15px;
+        }
+
+        nav {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #f7d1d8;
+        }
+
+        nav a {
+            color: #b36b7a;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: #d88193;
+        }
+
+        nav a:active {
+            color: #ff4d6d;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 30px;
+        }
+
+        .hero-container {
+            display: flex;
+            flex-direction: row-reverse; 
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            max-width: 1200px;
+            gap: 30px;
+        }
+
+        .ming-img {
+            width: 70%;
+            height: 100%;
+            margin-top: -32px;
+            margin-bottom: -110px;
+        }
+
+        .welcome-box {
+            width: 80%;
+            background: white;
+            padding: 50px 40px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            text-align: center; 
+            border: 1px solid #ffdae0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .welcome-box h2 {
+            margin: 0 0 20px 0;
+            color: #b36b7a;
+            font-size: 26px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .welcome-box p {
+            margin: 0;
+            color: #6e5a5e;
+            line-height: 1.8;
+            font-size: 16px;
+            text-align: center; 
+        }
+
+        footer {
+            background-color: #ffffff;
+            padding: 25px;
+            text-align: center;
+            color: #d88193;
+            font-size: 15px;
+            font-style: italic;
+            border-top: 1px solid #ffdae0;
+        }
+
+        @media (max-width: 992px) {
+            .welcome-box h2 {
+                white-space: normal;
+                font-size: 22px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-container {
+                flex-direction: column; 
+                text-align: center;
+            }
+            .ming-img, .welcome-box {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SOPHIA ABEGAIL Y. DAGOC</h1>
+        <span class="degree-subtitle">BS Information Technology - MWA</span>
+    </header>
+
+    <nav>
+        <a href="aboutme.html">About Me</a>
+    </nav>
+
+    <main>
+        <div class="hero-container">
+            <img src="mingmingg.png" alt="Welcome Image" class="ming-img">
+            
+            <section class="welcome-box">
+                <h2>୨୧ ──── Welcome to my Personal Website ──── ୨୧</h2>
+                <p>Sharing my journey and progress in the course of Web Systems & Technologies.</p>        
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>"It's a full-time job to believe in yourself. No days off!" ♡</p>
+    </footer>
+
+</body>
+</html>
